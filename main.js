@@ -19,7 +19,7 @@ window.addEventListener('scroll', () => {
 
 // ─── Mobile Nav Toggle ────────────────────────────────────
 const navToggle = document.getElementById('nav-toggle');
-const navLinks  = document.getElementById('nav-links');
+const navLinks = document.getElementById('nav-links');
 
 navToggle.addEventListener('click', () => {
   const isOpen = navLinks.classList.toggle('open');
@@ -54,7 +54,7 @@ const observer = new IntersectionObserver(
         const siblings = entry.target.parentElement.querySelectorAll('.fade-in');
         let delay = 0;
         siblings.forEach((el, idx) => {
-          if (el === entry.target) delay = idx * 100;
+          if (el === entry.target) delay = idx * 50;
         });
 
         setTimeout(() => {
@@ -66,8 +66,8 @@ const observer = new IntersectionObserver(
     });
   },
   {
-    threshold: 0.12,
-    rootMargin: '0px 0px -40px 0px'
+    threshold: 0.04,
+    rootMargin: '0px 0px 0px 0px'
   }
 );
 
@@ -75,7 +75,7 @@ document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 
 // ─── Active Nav Link Highlighting ────────────────────────
 const sections = document.querySelectorAll('section[id]');
-const links    = document.querySelectorAll('.nav-links a:not(.nav-cta)');
+const links = document.querySelectorAll('.nav-links a:not(.nav-cta)');
 
 const sectionObserver = new IntersectionObserver(
   (entries) => {
@@ -101,8 +101,8 @@ sections.forEach(s => sectionObserver.observe(s));
 // ─── Smooth-scroll for anchor links (fallback) ───────────
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', function (e) {
-    const targetId  = this.getAttribute('href');
-    const targetEl  = document.querySelector(targetId);
+    const targetId = this.getAttribute('href');
+    const targetEl = document.querySelector(targetId);
     if (!targetEl) return;
 
     e.preventDefault();

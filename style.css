@@ -143,8 +143,8 @@ h4 {
 /* Scroll-reveal */
 .fade-in {
   opacity: 0;
-  transform: translateY(28px);
-  transition: opacity 0.65s var(--transition), transform 0.65s var(--transition);
+  transform: translateY(18px);
+  transition: opacity 0.38s var(--transition), transform 0.38s var(--transition);
 }
 
 .fade-in.visible {
