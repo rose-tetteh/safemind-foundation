@@ -467,7 +467,8 @@ h4 {
 .hero-logo img {
   width: 320px;
   height: 320px;
-  object-fit: contain;
+  object-fit: cover;
+  border-radius: 50%;
   filter: drop-shadow(0 20px 48px rgba(0, 0, 0, 0.28));
   animation: float 5s ease-in-out infinite;
 }
@@ -859,8 +860,6 @@ footer {
 }
 
 /* Brand column */
-.footer-brand {}
-
 .footer-logo {
   display: flex;
   align-items: center;
