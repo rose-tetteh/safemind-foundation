@@ -12,6 +12,10 @@
     content="Focusing on youth mental health in Ghana and everything that comes with it." />
   <meta property="og:image" content="SafeMind Logo.jpeg" />
 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Instrument+Sans:wght@400;500;600&display=swap" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     crossorigin="anonymous" />
   <link rel="stylesheet" href="style.css" />
@@ -25,17 +29,15 @@
   <nav id="navbar" role="navigation" aria-label="Main navigation">
     <div class="container nav-inner">
       <a href="#hero" class="nav-logo" aria-label="SafeMind Foundation Home">
-        <img src="SafeMind Logo.jpeg" alt="SafeMind Foundation Logo" />
-        <div>
-          <div class="nav-logo-text">SafeMind Foundation</div>
-          <div class="nav-logo-tagline">a beacon of hope</div>
-        </div>
+        <img src="SafeMind Logo.jpeg" alt="" />
+        <span class="nav-logo-text">SafeMind Foundation</span>
       </a>
 
       <ul class="nav-links" id="nav-links">
-        <li><a href="#about">About Us</a></li>
-        <li><a href="#mission-vision">Mission & Vision</a></li>
+        <li><a href="#about">About</a></li>
         <li><a href="#stories">SafeMind Stories</a></li>
+        <li><a href="#mission-vision">Mission &amp; Vision</a></li>
+        <li><a href="#help">Get Help</a></li>
         <li><a href="#connect" class="nav-cta">Connect With Us</a></li>
       </ul>
 
@@ -45,227 +47,221 @@
     </div>
   </nav>
 
-  <!-- ══════════════════════════════════════
-       HERO
-  ══════════════════════════════════════ -->
-  <section id="hero" aria-label="Hero section">
-    <div class="hero-bg-circles" aria-hidden="true">
-      <span></span><span></span><span></span>
-    </div>
+  <main>
 
-    <div class="container hero-content">
-      <div class="hero-text">
-        <div class="hero-badge-pill">
-          <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
-          Transforming experiences into triumph
-        </div>
+    <!-- ══════════════════════════════════════
+         HERO
+    ══════════════════════════════════════ -->
+    <section id="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Youth mental health &middot; Ghana</p>
 
-        <h1 class="hero-title">
-          Healing. Resilience.
-          <span>Mental Wellness.</span>
-        </h1>
+          <h1 class="hero-title" id="hero-title">
+            You don't have to <em>carry it</em> alone.
+          </h1>
 
-        <p class="hero-tagline">— a beacon of hope</p>
+          <p class="hero-desc">
+            SafeMind Foundation creates safe, ethical spaces for young people to talk about mental health,
+            share what they have lived through, and heal in community.
+          </p>
 
-        <p class="hero-desc">
-          We are dedicated to creating a society where mental wellness is recognised, understood, and
-          embraced by everyone. You are not alone on this journey.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#mission-vision" class="btn-primary" id="hero-mission-btn">
-            Discover Our Purpose
-            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-          </a>
-          <a href="#connect" class="btn-secondary" id="hero-connect-btn">
-            Connect With Us
-          </a>
-        </div>
-      </div>
-
-      <div class="hero-logo">
-        <img src="SafeMind Logo.jpeg" alt="SafeMind Foundation — A Beacon of Hope" />
-        <div class="hero-floating-badge">
-          <div class="hero-badge-icon">
-            <i class="fa-solid fa-earth-africa" aria-hidden="true"></i>
-          </div>
-          <div>
-            <p class="hero-badge-title">Worldwide</p>
-            <p class="hero-badge-sub">Mental Health Advocacy</p>
+          <div class="hero-actions">
+            <a href="mailto:info@safemindfoundation.com?subject=Sharing%20my%20story" class="btn btn-primary"
+              id="hero-story-btn">Share your story</a>
+            <a href="#help" class="link-arrow" id="hero-help-btn">Find support <span aria-hidden="true">&rarr;</span></a>
           </div>
         </div>
-      </div>
-    </div>
 
-    <div class="hero-scroll-hint" aria-hidden="true">Scroll</div>
-  </section>
-
-  <!-- ══════════════════════════════════════
-       ABOUT / WHO WE ARE
-  ══════════════════════════════════════ -->
-  <section id="about" aria-labelledby="about-title">
-    <div class="container about-grid">
-
-      <div class="about-image-wrap fade-in">
-        <div class="about-logo-display">
-          <img src="SafeMind Logo.jpeg" alt="SafeMind Foundation" />
-        </div>
+        <!-- Arch panel: swap the words for a session photo once we have one -->
+        <aside class="hero-arch" aria-label="What we stand for">
+          <p class="hero-arch-label">What we stand for</p>
+          <p class="hero-arch-words">
+            <span>Healing.</span>
+            <span>Resilience.</span>
+            <span><em>Mental wellness.</em></span>
+          </p>
+          <p class="hero-arch-sign">— a beacon of hope</p>
+        </aside>
       </div>
 
-      <div class="about-text fade-in">
-        <span class="section-label">Who We Are</span>
-        <h2 class="section-title" id="about-title">Championing Youth Mental Health in Ghana</h2>
-        <p class="section-subtitle">
-          SafeMind Foundation is a mental health care organisation dedicated to breaking the silence
-          around mental health among young people. We believe every voice deserves to be heard,
-          every experience deserves dignity, and every person deserves the chance to heal.
-        </p>
+      <div class="container">
+        <ul class="hero-formats" aria-label="Ways to take part">
+          <li>Moderated conversations</li>
+          <li>One-on-one sessions</li>
+          <li>Panel discussions</li>
+          <li>Anonymous submissions</li>
+        </ul>
+      </div>
+    </section>
 
-        <div class="about-pillars">
-          <div class="pillar">
-            <span class="pillar-icon">🛡️</span>
-            <div>
-              <h4>Safe Spaces</h4>
-              <p>We create ethical and compassionate environments where individuals can share their stories without fear
-                or judgement.</p>
-            </div>
-          </div>
-          <div class="pillar">
-            <span class="pillar-icon">🌱</span>
-            <div>
-              <h4>Healing & Growth</h4>
+    <!-- ══════════════════════════════════════
+         ABOUT / WHO WE ARE
+    ══════════════════════════════════════ -->
+    <section id="about" aria-labelledby="about-title">
+      <div class="container split">
+        <header class="split-head fade-in">
+          <p class="eyebrow">01 — Who we are</p>
+          <h2 class="section-title" id="about-title">Breaking the silence around youth mental health in Ghana.</h2>
+        </header>
+
+        <div class="split-body fade-in">
+          <p class="lead">
+            SafeMind Foundation is a mental health care organisation dedicated to breaking the silence
+            around mental health among young people. We believe every voice deserves to be heard,
+            every experience deserves dignity, and every person deserves the chance to heal.
+          </p>
+
+          <ol class="numbered-list">
+            <li>
+              <h3>Safe spaces</h3>
+              <p>We create ethical and compassionate environments where individuals can share their stories without
+                fear or judgement.</p>
+            </li>
+            <li>
+              <h3>Healing &amp; growth</h3>
               <p>Through community, connection, and shared experience, we help survivors discover their power to heal
                 and thrive.</p>
-            </div>
-          </div>
-          <div class="pillar">
-            <span class="pillar-icon">📢</span>
-            <div>
-              <h4>Advocacy & Awareness</h4>
+            </li>
+            <li>
+              <h3>Advocacy &amp; awareness</h3>
               <p>We amplify voices to reduce stigma, foster empathy, and advance mental health awareness across Ghana
                 and beyond.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         SAFEMIND STORIES
+    ══════════════════════════════════════ -->
+    <section id="stories" aria-labelledby="stories-title">
+      <div class="container split">
+        <header class="split-head fade-in">
+          <p class="eyebrow">02 — SafeMind Stories</p>
+          <h2 class="section-title" id="stories-title">Lived experience, shared safely.</h2>
+          <p class="section-intro">
+            A storytelling initiative providing a safe, ethical, and compassionate space for individuals
+            to share lived experiences around mental health, trauma, recovery, and healing.
+          </p>
+          <a href="mailto:info@safemindfoundation.com?subject=Sharing%20my%20story" class="link-arrow">
+            Share your story <span aria-hidden="true">&rarr;</span>
+          </a>
+        </header>
+
+        <ul class="format-list fade-in">
+          <li>
+            <h3>Moderated conversations</h3>
+            <p>Carefully guided discussions where every voice is respected and every story is given the dignity it
+              deserves.</p>
+          </li>
+          <li>
+            <h3>One-on-one sessions</h3>
+            <p>Personalised, private sessions offering individuals a trusted space to speak and be truly heard.</p>
+          </li>
+          <li>
+            <h3>Panel discussions</h3>
+            <p>Structured conversations that bring lived experience and informed voices into the same room.</p>
+          </li>
+          <li>
+            <h3>Anonymous submissions</h3>
+            <p>A safe outlet for anyone not ready to be named, so no story goes unheard, no matter the stage of
+              healing.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         MISSION & VISION
+    ══════════════════════════════════════ -->
+    <section id="mission-vision" aria-labelledby="mv-title">
+      <div class="container">
+        <p class="eyebrow fade-in">03 — Why we exist</p>
+        <h2 class="visually-hidden" id="mv-title">Mission and vision</h2>
+
+        <div class="statement fade-in">
+          <h3 class="statement-label">Our mission</h3>
+          <p class="statement-text">
+            To promote healing and resilience by providing informed mental health support, as well as
+            creating a society where mental wellness is recognised, understood, and embraced.
+          </p>
+        </div>
+
+        <div class="statement fade-in">
+          <h3 class="statement-label">Our vision</h3>
+          <p class="statement-text">
+            To be a worldwide institution where the experiences of mental health victims transform into
+            <em>triumph</em> — where survivors discover their power to heal, thrive, and light the path of
+            others' mental health advocacy and awareness.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         GET HELP
+    ══════════════════════════════════════ -->
+    <section id="help" aria-labelledby="help-title">
+      <div class="container">
+        <div class="help-box fade-in">
+          <div>
+            <p class="eyebrow">Get help</p>
+            <h2 class="help-title" id="help-title">Need to talk to someone?</h2>
+          </div>
+
+          <div class="help-body">
+            <div class="help-item help-urgent">
+              <p class="help-item-label">In an emergency</p>
+              <p>If you or someone you know is in immediate danger, call <a href="tel:112"><strong>112</strong></a>
+                or go to the nearest hospital.</p>
+            </div>
+            <!-- TODO: add Ghana mental health helpline numbers here once SafeMind has confirmed they are current -->
+            <div class="help-item">
+              <p class="help-item-label">Talk to SafeMind</p>
+              <p>Email us at <a href="mailto:info@safemindfoundation.com?subject=I%20need%20support"
+                  id="help-email">info@safemindfoundation.com</a>. You can tell us as much or as little as you want.
+              </p>
             </div>
           </div>
         </div>
       </div>
+    </section>
 
-    </div>
-  </section>
+    <!-- ══════════════════════════════════════
+         GET INVOLVED
+    ══════════════════════════════════════ -->
+    <section id="get-involved" aria-labelledby="involved-title">
+      <div class="container">
+        <header class="involved-head fade-in">
+          <h2 class="section-title" id="involved-title">There's a place for you here.</h2>
+          <p class="section-intro">
+            Whether you're seeking support, looking to share your story, or wanting to help others,
+            join us in lighting the path of mental health advocacy.
+          </p>
+        </header>
 
-  <!-- ══════════════════════════════════════
-       MISSION & VISION
-  ══════════════════════════════════════ -->
-  <section id="mission-vision" aria-labelledby="mv-title">
-    <div class="container">
-
-      <div class="section-header fade-in">
-        <h2 class="section-title centered" id="mv-title">Our Driving Force</h2>
-        <div class="section-underline"></div>
-        <p class="section-subtitle centered">
-          Everything we do is guided by a deep commitment to transforming lives and fostering a
-          global community of support and understanding.
-        </p>
-      </div>
-
-      <div class="mv-grid">
-        <!-- Mission -->
-        <div class="mv-card mission-card fade-in">
-          <div class="mv-card-corner mission-corner"></div>
-          <div class="mv-card-body">
-            <div class="mv-card-icon mission-icon">
-              <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>
-            </div>
-            <h3>Our Mission</h3>
-            <p>
-              "Our mission is to promote healing and resilience by providing informed mental health
-              support as well as creating a society where mental wellness is recognised, understood,
-              and embraced."
-            </p>
-          </div>
-        </div>
-
-        <!-- Vision -->
-        <div class="mv-card vision-card fade-in">
-          <div class="mv-card-corner vision-corner"></div>
-          <div class="mv-card-body">
-            <div class="mv-card-icon vision-icon">
-              <i class="fa-solid fa-sun" aria-hidden="true"></i>
-            </div>
-            <h3>Our Vision</h3>
-            <p>
-              "Our vision is to be a worldwide institution where the experiences of mental health
-              victims transform into triumph — where survivors discover their power to heal, thrive,
-              and light the path of others' mental health advocacy and awareness."
-            </p>
-          </div>
+        <div class="involved-grid">
+          <a class="involved-item fade-in" href="mailto:info@safemindfoundation.com?subject=Sharing%20my%20story">
+            <h3>Share your story <span aria-hidden="true">&rarr;</span></h3>
+            <p>Speak in a session, on a panel, or send it in anonymously.</p>
+          </a>
+          <a class="involved-item fade-in" href="https://whatsapp.com/channel/0029Vb6fRbMLtOj4JRlnNE2s"
+            target="_blank" rel="noopener noreferrer">
+            <h3>Join a session <span aria-hidden="true">&rarr;</span></h3>
+            <p>Follow our WhatsApp channel to hear about upcoming conversations and workshops.</p>
+          </a>
+          <a class="involved-item fade-in"
+            href="mailto:info@safemindfoundation.com?subject=Partnering%20with%20SafeMind">
+            <h3>Partner with us <span aria-hidden="true">&rarr;</span></h3>
+            <p>Schools, organisations and volunteers who want to help us reach more young people.</p>
+          </a>
         </div>
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <!-- ══════════════════════════════════════
-       SAFEMIND STORIES
-  ══════════════════════════════════════ -->
-  <section id="stories" aria-labelledby="stories-title">
-    <div class="container">
-
-      <div class="section-header fade-in">
-        <h2 class="section-title centered" id="stories-title">SafeMind Stories</h2>
-        <div class="section-underline"></div>
-        <p class="section-subtitle centered">
-          A storytelling initiative providing a safe, ethical, and compassionate space for individuals
-          to share lived experiences around mental health, trauma, recovery, and healing.
-          Because you don't have to carry it alone. 🤍
-        </p>
-      </div>
-
-      <div class="stories-grid">
-        <div class="story-item fade-in">
-          <div class="story-item-icon">
-            <i class="fa-solid fa-microphone-lines" aria-hidden="true"></i>
-          </div>
-          <h4>Moderated Conversations</h4>
-          <p>Carefully guided discussions where every voice is respected and every story is given the dignity it
-            deserves.</p>
-        </div>
-        <div class="story-item fade-in">
-          <div class="story-item-icon">
-            <i class="fa-solid fa-handshake-simple" aria-hidden="true"></i>
-          </div>
-          <h4>One-on-One Sessions</h4>
-          <p>Personalised, private sessions offering individuals a trusted space to speak and be truly heard.</p>
-        </div>
-        <div class="story-item fade-in">
-          <div class="story-item-icon">
-            <i class="fa-solid fa-people-group" aria-hidden="true"></i>
-          </div>
-          <h4>Panel Discussions & Anonymous Submissions</h4>
-          <p>Structured conversations and safe anonymous outlets ensuring no story goes unheard, no matter the stage of
-            healing.</p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ══════════════════════════════════════
-       CTA BANNER
-  ══════════════════════════════════════ -->
-  <section id="cta" aria-label="Call to action">
-    <div class="cta-bg" aria-hidden="true"></div>
-    <div class="container cta-content">
-      <h2>Ready to transform experiences into triumph?</h2>
-      <p>
-        Join us in our mission to light the path of mental health advocacy. Whether you're seeking support,
-        looking to share your story, or wanting to help others — there's a place for you here.
-      </p>
-      <div class="cta-actions">
-        <a href="#stories" class="cta-btn-primary">Get Involved Today</a>
-        <a href="mailto:info@safemindfoundation.com" class="cta-btn-outline">Seek Support</a>
-      </div>
-    </div>
-  </section>
+  </main>
 
   <!-- ══════════════════════════════════════
        FOOTER / CONNECT
@@ -273,75 +269,66 @@
   <footer id="connect" role="contentinfo" aria-label="Footer and contact information">
     <div class="container footer-grid">
 
-      <!-- Brand column -->
       <div class="footer-brand">
         <div class="footer-logo">
-          <img src="SafeMind Logo.jpeg" alt="SafeMind Foundation" />
+          <img src="SafeMind Logo.jpeg" alt="SafeMind Foundation logo" />
           <div>
-            <div class="footer-logo-text">SafeMind Foundation</div>
-            <div class="footer-logo-tagline">a beacon of hope</div>
+            <p class="footer-logo-text">SafeMind Foundation</p>
+            <p class="footer-logo-tagline">a beacon of hope</p>
           </div>
         </div>
         <p class="footer-brand-desc">
-          Promoting healing, resilience, and transforming the experiences of mental health
-          victims into triumph worldwide.
+          Promoting healing and resilience, and transforming the experiences of mental health
+          victims into triumph.
         </p>
-        <div class="social-icons">
-          <a href="https://www.linkedin.com/company/safemind-foundation/" target="_blank" rel="noopener noreferrer"
-            class="social-btn linkedin" id="connect-linkedin" aria-label="SafeMind on LinkedIn">
-            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
-          </a>
-          <a href="https://whatsapp.com/channel/0029Vb6fRbMLtOj4JRlnNE2s" target="_blank" rel="noopener noreferrer"
-            class="social-btn whatsapp" id="connect-whatsapp" aria-label="SafeMind WhatsApp Channel">
-            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-          </a>
-          <a href="https://www.instagram.com/safemindfoundationgh?igsh=d2lob3IwM3dmczZt" target="_blank"
-            rel="noopener noreferrer" class="social-btn instagram" id="connect-instagram"
-            aria-label="SafeMind on Instagram">
-            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
-          </a>
-        </div>
       </div>
 
-      <!-- Quick links -->
       <div class="footer-col">
-        <h4>Quick Links</h4>
+        <h4>Explore</h4>
         <ul>
-          <li><a href="#hero">Home</a></li>
-          <li><a href="#about">About Us</a></li>
-          <li><a href="#mission-vision">Mission & Vision</a></li>
+          <li><a href="#about">About</a></li>
           <li><a href="#stories">SafeMind Stories</a></li>
+          <li><a href="#mission-vision">Mission &amp; Vision</a></li>
+          <li><a href="#help">Get Help</a></li>
         </ul>
       </div>
 
-      <!-- Contact -->
       <div class="footer-col">
-        <h4>Contact Us</h4>
-        <ul class="footer-contact-list">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@safemindfoundation.com" id="connect-email">info@safemindfoundation.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <ul class="footer-social">
           <li>
-            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-            <a href="mailto:info@safemindfoundation.com" id="connect-email">info@safemindfoundation.com</a>
+            <a href="https://www.linkedin.com/company/safemind-foundation/" target="_blank" rel="noopener noreferrer"
+              id="connect-linkedin">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+            </a>
           </li>
           <li>
-            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-            <a href="https://whatsapp.com/channel/0029Vb6fRbMLtOj4JRlnNE2s" target="_blank"
-              rel="noopener noreferrer">WhatsApp Channel</a>
-          </li>
-          <li>
-            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
             <a href="https://www.instagram.com/safemindfoundationgh?igsh=d2lob3IwM3dmczZt" target="_blank"
-              rel="noopener noreferrer">@safemindfoundationgh</a>
+              rel="noopener noreferrer" id="connect-instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://whatsapp.com/channel/0029Vb6fRbMLtOj4JRlnNE2s" target="_blank" rel="noopener noreferrer"
+              id="connect-whatsapp">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp Channel
+            </a>
           </li>
         </ul>
       </div>
 
     </div>
 
-    <div class="footer-bottom">
-      <div class="container footer-bottom-inner">
-        <p>&copy; <span id="footer-year"></span> SafeMind Foundation — Focusing on youth mental health and everything
-          that comes with it.</p>
-      </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footer-year"></span> SafeMind Foundation — Focusing on youth mental health and everything
+        that comes with it.</p>
     </div>
   </footer>
 

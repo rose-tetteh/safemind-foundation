@@ -83,17 +83,13 @@ const sectionObserver = new IntersectionObserver(
       if (entry.isIntersecting) {
         const id = entry.target.id;
         links.forEach(link => {
-          link.style.color = '';
-          link.style.fontWeight = '';
-          if (link.getAttribute('href') === `#${id}`) {
-            link.style.color = 'var(--purple)';
-            link.style.fontWeight = '600';
-          }
+          link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
         });
       }
     });
   },
-  { threshold: 0.5 }
+  // Fire when a section crosses the middle of the viewport, so tall sections still count
+  { rootMargin: '-45% 0px -50% 0px' }
 );
 
 sections.forEach(s => sectionObserver.observe(s));
