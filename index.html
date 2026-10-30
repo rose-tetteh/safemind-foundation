@@ -36,6 +36,7 @@
       <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#stories">SafeMind Stories</a></li>
+        <li><a href="#events">Events</a></li>
         <li><a href="#mission-vision">Mission &amp; Vision</a></li>
         <li><a href="#help">Get Help</a></li>
         <li><a href="#connect" class="nav-cta">Connect With Us</a></li>
@@ -71,6 +72,9 @@
               id="hero-story-btn">Share your story</a>
             <a href="#help" class="link-arrow" id="hero-help-btn">Find support <span aria-hidden="true">&rarr;</span></a>
           </div>
+
+          <!-- Filled from events.js with the next upcoming event -->
+          <a href="#events" class="hero-next" id="hero-next" hidden></a>
         </div>
 
         <figure class="hero-arch">
@@ -199,11 +203,36 @@
     </section>
 
     <!-- ══════════════════════════════════════
+         EVENTS (rendered from events.js)
+    ══════════════════════════════════════ -->
+    <section id="events" aria-labelledby="events-title">
+      <div class="container">
+        <header class="events-head fade-in">
+          <p class="eyebrow">03 — Events</p>
+          <h2 class="section-title" id="events-title">Sessions, webinars and outreach.</h2>
+          <p class="section-intro">
+            Join an upcoming conversation, or catch up on the stories and lessons we have shared.
+          </p>
+        </header>
+
+        <div id="events-upcoming"></div>
+
+        <h3 class="events-subtitle" id="events-past-title" hidden>Past events</h3>
+        <ul class="events-grid" id="events-past" aria-labelledby="events-past-title"></ul>
+
+        <noscript>
+          <p class="section-intro">See our latest events on
+            <a href="https://www.linkedin.com/company/safemind-foundation/posts/">LinkedIn</a>.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
          MISSION & VISION
     ══════════════════════════════════════ -->
     <section id="mission-vision" aria-labelledby="mv-title">
       <div class="container">
-        <p class="eyebrow fade-in">03 — Why we exist</p>
+        <p class="eyebrow fade-in">04 — Why we exist</p>
         <h2 class="visually-hidden" id="mv-title">Mission and vision</h2>
 
         <div class="statement fade-in">
@@ -283,10 +312,9 @@
             <h3>Share your story <span aria-hidden="true">&rarr;</span></h3>
             <p>Speak in a session, on a panel, or send it in anonymously.</p>
           </a>
-          <a class="involved-item fade-in" href="https://whatsapp.com/channel/0029Vb6fRbMLtOj4JRlnNE2s"
-            target="_blank" rel="noopener noreferrer">
+          <a class="involved-item fade-in" href="#events">
             <h3>Join a session <span aria-hidden="true">&rarr;</span></h3>
-            <p>Follow our WhatsApp channel to hear about upcoming conversations and workshops.</p>
+            <p>See what's coming up next, from SafeMind Stories to our quarterly webinars.</p>
           </a>
           <a class="involved-item fade-in"
             href="mailto:info@safemindfoundation.com?subject=Partnering%20with%20SafeMind">
@@ -324,6 +352,7 @@
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#stories">SafeMind Stories</a></li>
+          <li><a href="#events">Events</a></li>
           <li><a href="#mission-vision">Mission &amp; Vision</a></li>
           <li><a href="#help">Get Help</a></li>
         </ul>
@@ -368,6 +397,23 @@
     </div>
   </footer>
 
+  <!-- Flyer / excerpt viewer -->
+  <dialog class="event-viewer" id="event-viewer" aria-labelledby="event-viewer-title">
+    <button class="event-viewer-close" type="button" aria-label="Close" data-close>&times;</button>
+    <figure>
+      <img id="event-viewer-img" src="" alt="" />
+      <figcaption>
+        <p class="event-viewer-title" id="event-viewer-title"></p>
+        <div class="event-viewer-nav">
+          <button type="button" data-step="-1" aria-label="Previous image">&larr;</button>
+          <span id="event-viewer-count"></span>
+          <button type="button" data-step="1" aria-label="Next image">&rarr;</button>
+        </div>
+      </figcaption>
+    </figure>
+  </dialog>
+
+  <script src="events.js"></script>
   <script src="main.js"></script>
 </body>
 
