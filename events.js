@@ -47,7 +47,7 @@ window.SAFEMIND_EVENTS = [
     type: 'Summit',
     place: 'Margaret McCready Resource Center, University of Ghana',
     people: 'Represented by Janet Gyamfi, Desmond Akuayi and Stephen Nana Kwaku Amponsah',
-    summary: 'SafeMind joined as an official NGO collaborator at the summit organised by TellMonifa, themed "Let\'s Talk About It: Because Sometimes, We Just Need Someone to Listen."',
+    summary: 'SafeMind joined as an official NGO collaborator at the summit organised by Tellmonifa, themed "Let\'s Talk About It: Because Sometimes, We Just Need Someone to Listen."',
     images: [
       {
         src: 'assets/events/2026-10-wmhd-summit.jpg',

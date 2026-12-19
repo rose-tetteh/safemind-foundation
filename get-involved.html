@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get involved — SafeMind Foundation</title>
+  <meta name="description"
+    content="Share your story, volunteer, donate, partner with SafeMind or bring us to your school." />
+  <meta property="og:title" content="Get involved — SafeMind Foundation" />
+  <meta property="og:description"
+    content="Share your story, volunteer, donate, partner with SafeMind or bring us to your school." />
+  <meta property="og:image" content="SafeMind Logo.jpeg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Instrument+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════
+       NAVBAR (same on every page)
+  ══════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="SafeMind Foundation Home">
+        <img src="SafeMind Logo.jpeg" alt="" />
+        <span class="nav-logo-text">SafeMind Foundation</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="what-we-do.html">What we do</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="get-help.html">Get help</a></li>
+        <li><a href="get-involved.html" class="nav-cta">Get involved</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ══════════════════════════════════════
+         PAGE HEADER
+    ══════════════════════════════════════ -->
+    <header class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Get involved</p>
+        <h1>There's a <em>place</em> for you here.</h1>
+        <p>
+          Whether you're looking to share your story or wanting to help others, join us in lighting the path of
+          mental health advocacy.
+        </p>
+        <nav class="page-jump" aria-label="On this page">
+          <a href="#share">Share your story</a>
+          <a href="#volunteer">Volunteer</a>
+          <a href="#donate">Donate</a>
+          <a href="#partner">Partner or bring us to your school</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ══════════════════════════════════════
+         SHARE YOUR STORY
+    ══════════════════════════════════════ -->
+    <section id="share" aria-labelledby="share-title">
+      <div class="container two-col">
+        <header class="fade-in">
+          <p class="eyebrow">Share your story</p>
+          <h2 class="section-title" id="share-title">Your story could be the hope someone needs.</h2>
+          <p class="section-intro">
+            SafeMind Stories gives you a safe, ethical and compassionate space to share what you've lived through
+            — on your terms.
+          </p>
+          <div class="btn-row">
+            <a href="mailto:info@safemindfoundation.com?subject=Sharing%20my%20story" class="btn btn-primary">Share
+              your story</a>
+          </div>
+        </header>
+
+        <ul class="tick-list fade-in">
+          <li><strong>In a SafeMind Stories webinar</strong> — tell your story in a full, guided session.</li>
+          <li><strong>Anonymously</strong> — we never publish anything that could identify you.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         VOLUNTEER (open application — no fixed roles for now)
+    ══════════════════════════════════════ -->
+    <section id="volunteer" class="section-tint" aria-labelledby="volunteer-title">
+      <div class="container two-col">
+        <header class="fade-in">
+          <p class="eyebrow">Volunteer</p>
+          <h2 class="section-title" id="volunteer-title">Give your time and skills.</h2>
+          <p class="section-intro">Help us run sessions, reach more schools and spread the word. Tell us a little about
+            yourself and how you'd like to help, and we'll be in touch.</p>
+        </header>
+
+        <form class="form fade-in" data-mailto="info@safemindfoundation.com" data-subject="Volunteer application"
+          aria-label="Volunteer application">
+          <div>
+            <label for="v-name">Full name</label>
+            <input id="v-name" name="Name" required autocomplete="name" />
+          </div>
+          <div>
+            <label for="v-email">Email</label>
+            <input id="v-email" name="Email" type="email" required autocomplete="email" />
+          </div>
+          <div>
+            <label for="v-phone">Phone</label>
+            <input id="v-phone" name="Phone" type="tel" autocomplete="tel" />
+          </div>
+          <div>
+            <label for="v-time">Availability</label>
+            <select id="v-time" name="Availability">
+              <option>Weekdays</option>
+              <option>Weekends</option>
+              <option>Flexible</option>
+            </select>
+          </div>
+          <div class="full">
+            <label for="v-how">How would you like to help? Any skills or experience?</label>
+            <textarea id="v-how" name="How I'd like to help"></textarea>
+          </div>
+          <div class="full">
+            <label for="v-why">Why would you like to volunteer with SafeMind?</label>
+            <textarea id="v-why" name="Why"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send application</button>
+          <p class="form-note full">Sending opens your email app with your answers filled in.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         DONATE
+         TODO(founder): Mobile Money number, network and account name (founder sending)
+    ══════════════════════════════════════ -->
+    <section id="donate" aria-labelledby="donate-title">
+      <div class="container two-col">
+        <header class="fade-in">
+          <p class="eyebrow">Donate</p>
+          <h2 class="section-title" id="donate-title">Help us reach more young people.</h2>
+          <p class="section-intro">
+            Your gift helps us run sessions, visit more schools and keep support available to young people who need
+            it.
+          </p>
+          <p class="section-intro">To give another way, or to ask about donating, email
+            <a href="mailto:info@safemindfoundation.com?subject=Donating%20to%20SafeMind">info@safemindfoundation.com</a>.</p>
+        </header>
+
+        <div class="donate-box todo-block fade-in">
+          <h3>Give by Mobile Money</h3>
+          <dl>
+            <dt>Network</dt>
+            <dd><span class="todo" title="Placeholder">[Network]</span></dd>
+            <dt>Number</dt>
+            <dd><span class="todo" title="Placeholder — not a real number">000 000 0000</span></dd>
+            <dt>Name</dt>
+            <dd><span class="todo" title="Placeholder">[Account name]</span></dd>
+            <dt>Reference</dt>
+            <dd>Donation</dd>
+          </dl>
+          <p>After giving, please email <a href="mailto:info@safemindfoundation.com?subject=Donation">info@safemindfoundation.com</a>
+            so we can thank you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         PARTNER / BRING SAFEMIND TO YOUR SCHOOL
+    ══════════════════════════════════════ -->
+    <section id="partner" class="section-deep" aria-labelledby="partner-title">
+      <div class="container two-col">
+        <header class="fade-in">
+          <p class="eyebrow">Partner with us</p>
+          <h2 class="section-title" id="partner-title">Bring SafeMind to your school or organisation.</h2>
+          <p class="section-intro">
+            We're open to collaborations with schools, organisations, mental health professionals, corporate bodies
+            and NGOs who believe in the importance of mental health.
+          </p>
+
+          <p class="section-intro">School visits are free. Email us and we'll plan a session together.</p>
+
+          <div class="btn-row">
+            <a class="btn btn-primary"
+              href="mailto:info@safemindfoundation.com?subject=Invite%20SafeMind%20to%20our%20school%20or%20organisation&body=School%20or%20organisation%3A%20%0ALocation%3A%20%0ANumber%20of%20people%3A%20%0APreferred%20dates%3A%20%0AContact%20person%20and%20phone%3A%20">Invite
+              SafeMind</a>
+            <a class="btn btn-secondary"
+              href="mailto:info@safemindfoundation.com?subject=Partnering%20with%20SafeMind">Partner with us</a>
+          </div>
+        </header>
+
+        <figure class="involved-photo fade-in">
+          <img src="assets/images/aya-minds-building-the-village-2026.jpg"
+            alt="Panel discussion in front of an Aya Minds presentation screen, with an audience in the foreground" />
+          <figcaption>With Aya Minds Collective at CDD Ghana for the launch of "Building the Village", July 2026.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         CONTACT
+         TODO(founder): phone / WhatsApp Business, office hours
+    ══════════════════════════════════════ -->
+    <section id="contact" class="section-tint" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head fade-in">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title" id="contact-title">Talk to us.</h2>
+          <p class="section-intro">Questions, partnership ideas or press enquiries — we'd love to hear from you.</p>
+        </header>
+
+        <ul class="contact-grid fade-in">
+          <li>
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            <strong>Email</strong>
+            <a href="mailto:info@safemindfoundation.com">info@safemindfoundation.com</a>
+          </li>
+          <li>
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            <strong>Phone &amp; WhatsApp</strong>
+            <span class="todo" title="Placeholder">+233 00 000 0000</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <strong>Location</strong>
+            Kumasi, Ghana
+          </li>
+          <li>
+            <i class="fa-solid fa-clock" aria-hidden="true"></i>
+            <strong>Office hours</strong>
+            <span class="todo" title="Placeholder">Mon – Fri, 9:00 – 17:00</span>
+          </li>
+        </ul>
+
+        <ul class="social-row fade-in" aria-label="SafeMind on social media">
+          <li><a href="https://www.linkedin.com/company/safemind-foundation/" target="_blank" rel="noopener noreferrer"><i
+                class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/safemindfoundationgh?igsh=d2lob3IwM3dmczZt" target="_blank"
+              rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram</a></li>
+          <li><a href="https://whatsapp.com/channel/0029Vb6fRbMLtOj4JRlnNE2s" target="_blank"
+              rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp Channel</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════
+       FOOTER (same on every page)
+  ══════════════════════════════════════ -->
+  <footer id="connect" role="contentinfo" aria-label="Footer and contact information">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="SafeMind Logo.jpeg" alt="SafeMind Foundation logo" />
+          <div>
+            <p class="footer-logo-text">SafeMind Foundation</p>
+            <p class="footer-logo-tagline">a beacon of hope</p>
+          </div>
+        </div>
+        <p class="footer-brand-desc">
+          Promoting healing and resilience, and transforming the experiences of mental health
+          victims into triumph.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="what-we-do.html">What we do</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="get-help.html">Get help</a></li>
+          <li><a href="get-involved.html">Get involved</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@safemindfoundation.com" id="connect-email">info@safemindfoundation.com</a></li>
+          <!-- TODO(founder): phone / WhatsApp Business number -->
+          <li><span class="todo" title="Placeholder — replace with SafeMind's phone or WhatsApp number">+233 00 000 0000</span></li>
+          <li>Kumasi, Ghana</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <ul class="footer-social">
+          <li>
+            <a href="https://www.linkedin.com/company/safemind-foundation/" target="_blank" rel="noopener noreferrer"
+              id="connect-linkedin">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/safemindfoundationgh?igsh=d2lob3IwM3dmczZt" target="_blank"
+              rel="noopener noreferrer" id="connect-instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://whatsapp.com/channel/0029Vb6fRbMLtOj4JRlnNE2s" target="_blank" rel="noopener noreferrer"
+              id="connect-whatsapp">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp Channel
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footer-year"></span> SafeMind Foundation — Focusing on youth mental health and everything
+        that comes with it.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

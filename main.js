@@ -88,16 +88,19 @@ function openViewer(ev, index = 0) {
   viewer.showModal();
 }
 
-viewer.addEventListener('click', (e) => {
-  if (e.target === viewer || e.target.closest('[data-close]')) viewer.close();
-  const step = e.target.closest('[data-step]');
-  if (step) showImage(viewing.index + Number(step.dataset.step));
-});
+// Only pages that show events include the viewer
+if (viewer) {
+  viewer.addEventListener('click', (e) => {
+    if (e.target === viewer || e.target.closest('[data-close]')) viewer.close();
+    const step = e.target.closest('[data-step]');
+    if (step) showImage(viewing.index + Number(step.dataset.step));
+  });
 
-viewer.addEventListener('keydown', (e) => {
-  if (e.key === 'ArrowRight') showImage(viewing.index + 1);
-  if (e.key === 'ArrowLeft') showImage(viewing.index - 1);
-});
+  viewer.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') showImage(viewing.index + 1);
+    if (e.key === 'ArrowLeft') showImage(viewing.index - 1);
+  });
+}
 
 function coverButton(ev, className) {
   const btn = el('button', className);
@@ -156,7 +159,7 @@ function renderPast(ev) {
   const body = el('div', 'event-card-body');
   body.append(
     el('p', 'event-meta', `${formatWhen(ev, { day: 'numeric', month: 'long', year: 'numeric' })} · ${ev.type}`),
-    el('h4', 'event-card-title', ev.title),
+    el('h3', 'event-card-title', ev.title),
     el('p', 'event-summary', ev.summary),
   );
   if (ev.post) {
@@ -178,12 +181,22 @@ function renderEvents(events) {
   const upcoming = events.filter((e) => parseDate(e.date) >= today).sort((a, b) => a.date.localeCompare(b.date));
   const past = events.filter((e) => parseDate(e.date) < today).sort((a, b) => b.date.localeCompare(a.date));
 
+  // Each page includes only the event slots it shows; data-limit caps the upcoming list (home shows one)
   const upcomingWrap = document.getElementById('events-upcoming');
-  if (upcoming.length) {
-    upcoming.forEach((ev) => upcomingWrap.append(renderUpcoming(ev, today)));
+  if (upcomingWrap) {
+    const limit = Number(upcomingWrap.dataset.limit) || upcoming.length;
+    if (upcoming.length) {
+      upcoming.slice(0, limit).forEach((ev) => upcomingWrap.append(renderUpcoming(ev, today)));
+    } else {
+      const none = el('div', 'event-none fade-in');
+      none.append(el('p', '', 'No upcoming events right now. Follow us on WhatsApp or LinkedIn to hear about the next one first.'));
+      upcomingWrap.append(none);
+    }
+  }
 
+  const heroNext = document.getElementById('hero-next');
+  if (heroNext && upcoming.length) {
     const next = upcoming[0];
-    const heroNext = document.getElementById('hero-next');
     heroNext.append(
       el('span', 'hero-next-label', 'Next session'),
       el('span', '', `${next.title.split(':')[0].trim()} · ${formatWhen(next, { weekday: 'short', day: 'numeric', month: 'short' })}`),
@@ -191,14 +204,10 @@ function renderEvents(events) {
     );
     heroNext.lastChild.setAttribute('aria-hidden', 'true');
     heroNext.hidden = false;
-  } else {
-    const none = el('div', 'event-none fade-in');
-    none.append(el('p', '', 'No upcoming events right now. Follow us on WhatsApp or LinkedIn to hear about the next one first.'));
-    upcomingWrap.append(none);
   }
 
-  if (past.length) {
-    const list = document.getElementById('events-past');
+  const list = document.getElementById('events-past');
+  if (list && past.length) {
     past.forEach((ev) => list.append(renderPast(ev)));
     document.getElementById('events-past-title').hidden = false;
   }
@@ -273,26 +282,22 @@ const observer = new IntersectionObserver(
 
 document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 
-// ─── Active Nav Link Highlighting ────────────────────────
-const sections = document.querySelectorAll('section[id]');
-const links = document.querySelectorAll('.nav-links a:not(.nav-cta)');
+// ─── Current Page in Nav ─────────────────────────────────
+const currentPage = location.pathname.split('/').pop() || 'index.html';
+document.querySelectorAll('.nav-links a').forEach(link => {
+  if (link.getAttribute('href').split('#')[0] === currentPage) link.setAttribute('aria-current', 'page');
+});
 
-const sectionObserver = new IntersectionObserver(
-  (entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const id = entry.target.id;
-        links.forEach(link => {
-          link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
-        });
-      }
-    });
-  },
-  // Fire when a section crosses the middle of the viewport, so tall sections still count
-  { rootMargin: '-45% 0px -50% 0px' }
-);
-
-sections.forEach(s => sectionObserver.observe(s));
+// ─── Volunteer form: opens an email with the answers filled in ──
+// TODO(founder): replace with a Google Form or form service once SafeMind picks where applications go
+document.querySelectorAll('form[data-mailto]').forEach(form => {
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const lines = [...new FormData(form).entries()].map(([k, v]) => `${k}: ${v}`);
+    const subject = encodeURIComponent(form.dataset.subject || 'Website form');
+    location.href = `mailto:${form.dataset.mailto}?subject=${subject}&body=${encodeURIComponent(lines.join('\n'))}`;
+  });
+});
 
 // ─── Smooth-scroll for anchor links (fallback) ───────────
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {

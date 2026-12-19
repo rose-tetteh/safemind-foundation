@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events — SafeMind Foundation</title>
+  <meta name="description"
+    content="Upcoming and past SafeMind sessions, webinars and outreach, with flyers and recaps." />
+  <meta property="og:title" content="Events — SafeMind Foundation" />
+  <meta property="og:description"
+    content="Upcoming and past SafeMind sessions, webinars and outreach, with flyers and recaps." />
+  <meta property="og:image" content="SafeMind Logo.jpeg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Instrument+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════
+       NAVBAR (same on every page)
+  ══════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="SafeMind Foundation Home">
+        <img src="SafeMind Logo.jpeg" alt="" />
+        <span class="nav-logo-text">SafeMind Foundation</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="what-we-do.html">What we do</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="get-help.html">Get help</a></li>
+        <li><a href="get-involved.html" class="nav-cta">Get involved</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ══════════════════════════════════════
+         PAGE HEADER
+    ══════════════════════════════════════ -->
+    <header class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Events</p>
+        <h1>Sessions, webinars and <em>outreach</em>.</h1>
+        <p>Join an upcoming conversation, or catch up on the stories and lessons we have shared.</p>
+      </div>
+    </header>
+
+    <!-- ══════════════════════════════════════
+         EVENTS (rendered from events.js)
+    ══════════════════════════════════════ -->
+    <section id="events" aria-labelledby="events-title">
+      <div class="container">
+        <h2 class="events-subtitle first" id="events-title">Coming up</h2>
+        <div id="events-upcoming"></div>
+
+        <h2 class="events-subtitle" id="events-past-title" hidden>Past events</h2>
+        <ul class="events-grid" id="events-past" aria-labelledby="events-past-title"></ul>
+
+        <noscript>
+          <p class="section-intro">See our latest events on
+            <a href="https://www.linkedin.com/company/safemind-foundation/posts/">LinkedIn</a>.</p>
+        </noscript>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════
+       FOOTER (same on every page)
+  ══════════════════════════════════════ -->
+  <footer id="connect" role="contentinfo" aria-label="Footer and contact information">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="SafeMind Logo.jpeg" alt="SafeMind Foundation logo" />
+          <div>
+            <p class="footer-logo-text">SafeMind Foundation</p>
+            <p class="footer-logo-tagline">a beacon of hope</p>
+          </div>
+        </div>
+        <p class="footer-brand-desc">
+          Promoting healing and resilience, and transforming the experiences of mental health
+          victims into triumph.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="what-we-do.html">What we do</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="get-help.html">Get help</a></li>
+          <li><a href="get-involved.html">Get involved</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@safemindfoundation.com" id="connect-email">info@safemindfoundation.com</a></li>
+          <!-- TODO(founder): phone / WhatsApp Business number -->
+          <li><span class="todo" title="Placeholder — replace with SafeMind's phone or WhatsApp number">+233 00 000 0000</span></li>
+          <li>Kumasi, Ghana</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <ul class="footer-social">
+          <li>
+            <a href="https://www.linkedin.com/company/safemind-foundation/" target="_blank" rel="noopener noreferrer"
+              id="connect-linkedin">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/safemindfoundationgh?igsh=d2lob3IwM3dmczZt" target="_blank"
+              rel="noopener noreferrer" id="connect-instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://whatsapp.com/channel/0029Vb6fRbMLtOj4JRlnNE2s" target="_blank" rel="noopener noreferrer"
+              id="connect-whatsapp">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp Channel
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footer-year"></span> SafeMind Foundation — Focusing on youth mental health and everything
+        that comes with it.</p>
+    </div>
+  </footer>
+
+  <!-- Flyer / excerpt viewer -->
+  <dialog class="event-viewer" id="event-viewer" aria-labelledby="event-viewer-title">
+    <button class="event-viewer-close" type="button" aria-label="Close" data-close>&times;</button>
+    <figure>
+      <img id="event-viewer-img" src="" alt="" />
+      <figcaption>
+        <p class="event-viewer-title" id="event-viewer-title"></p>
+        <div class="event-viewer-nav">
+          <button type="button" data-step="-1" aria-label="Previous image">&larr;</button>
+          <span id="event-viewer-count"></span>
+          <button type="button" data-step="1" aria-label="Next image">&rarr;</button>
+        </div>
+      </figcaption>
+    </figure>
+  </dialog>
+
+  <script src="events.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
