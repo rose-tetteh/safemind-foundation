@@ -1394,26 +1394,6 @@ button.link-arrow {
   margin-bottom: 16px;
 }
 
-.founder-quote {
-  border-left: 4px solid var(--teal);
-  padding: 4px 0 4px 24px;
-  margin-bottom: 32px;
-}
-
-.founder-quote p {
-  font-family: var(--font-head);
-  font-size: clamp(1.3rem, 2.2vw, 1.7rem);
-  line-height: 1.4;
-  color: var(--purple-deep);
-  margin-bottom: 12px;
-}
-
-.founder-quote cite {
-  font-style: normal;
-  font-weight: 600;
-  color: var(--ink-soft);
-}
-
 .partner-logos {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -1444,19 +1424,23 @@ button.link-arrow {
 }
 
 .partner-name {
-  font-family: var(--font-head);
-  font-size: 1.6rem;
-  color: var(--purple-deep);
-  text-decoration: none;
+  display: inline-block;
+  border-radius: 8px;
+  transition: opacity 0.2s ease;
 }
 
 .partner-name:hover {
-  color: var(--purple);
-  text-decoration: underline;
+  opacity: 0.8;
+}
+
+.partner-logos.single .partner-name img {
+  display: block;
+  width: auto;
+  height: 40px;
 }
 
 .partner-logos.single p {
-  margin-top: 8px;
+  margin-top: 16px;
   color: var(--ink-soft);
 }
 
@@ -1464,6 +1448,77 @@ button.link-arrow {
   max-width: 100%;
   max-height: 64px;
   object-fit: contain;
+}
+
+/* Our story — milestone timeline */
+@media (min-width: 900px) {
+  .story-head {
+    position: sticky;
+    top: 120px;
+  }
+}
+
+.journey {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+.journey::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 10px;
+  bottom: 10px;
+  width: 2px;
+  background: var(--purple-faint);
+}
+
+.journey li {
+  position: relative;
+  padding: 0 0 36px 40px;
+}
+
+.journey li:last-child {
+  padding-bottom: 0;
+}
+
+.journey li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 3px solid var(--teal);
+}
+
+.journey-when {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal-ink);
+  margin-bottom: 6px;
+}
+
+.journey h3 {
+  font-family: var(--font-head);
+  font-size: 1.4rem;
+  line-height: 1.25;
+  color: var(--purple-deep);
+  margin-bottom: 8px;
+}
+
+.journey li > p:last-child {
+  color: var(--ink-soft);
+}
+
+.journey .journey-now::before {
+  background: var(--teal);
 }
 
 .team-avatar {
